@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feestdagen Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <h1>Feestdagen Dashboard</h1>
+    <p>Overzicht van de eerstvolgende feestdag(en) in Nederland.</p>
+    <section class="card">
+      <div class="toolbar">
+        <button id="refreshButton" type="button">Ververs feestdagen</button>
+      </div>
+      <div id="status" class="status">Gegevens worden geladen…</div>
+      <ul id="holidayList" class="holiday-list"></ul>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
